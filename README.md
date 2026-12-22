@@ -1,8 +1,6 @@
 # 📐 Programa de Iniciação à Docência: Eletromagnetismo
 
-Este repositório serve como uma demonstração do projeto desenvolvido no curso de Engenharia de Telecomunicações (UFC), sob a orientação do Prof. João Batista.
-
-O objetivo do programa é modernizar o ensino de Eletromagnetismo Aplicado por meio do desenvolvimento integrado de notebooks computacionais interativos e vídeos educativos apoiados por Inteligência Artificial.
+Este repositório reúne materiais e ferramentas desenvolvidos no curso de Engenharia de Telecomunicações da UFC para apoiar o ensino de Eletromagnetismo.
 
 ## Objetivos da Ferramenta
 - Transformar conceitos abstratos e equações diferenciais em visualizações gráficas acessíveis.
