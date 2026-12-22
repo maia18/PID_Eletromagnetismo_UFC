@@ -15,7 +15,7 @@ O objetivo do programa é modernizar o ensino de Eletromagnetismo Aplicado por m
 - **MathJax:** Para a formatação rigorosa de tabelas e resoluções matemáticas passo a passo.
 - **IA Generativa:** Apoio na estruturação de mídias educacionais.
 
-## Acesse as Simulações Interativas
+## Simulações Interativas
 
 > **Nota:** Para a correta visualização, recomenda-se abrir os notebooks diretamente no Google Colab.
 
