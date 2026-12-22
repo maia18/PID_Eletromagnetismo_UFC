@@ -1,6 +1,6 @@
-# 📐 Programa de Iniciação à Docência: Eletromagnetismo
+# 📐 Programa de Iniciação à Docência
 
-Este repositório reúne materiais e ferramentas desenvolvidos no curso de Engenharia de Telecomunicações da UFC para apoiar o ensino de Eletromagnetismo.
+Este repositório reúne materiais e ferramentas desenvolvidos no curso de Engenharia de Telecomunicações da UFC para apoiar o ensino de **Eletromagnetismo**.
 
 ## Objetivos da Ferramenta
 - Transformar conceitos abstratos e equações diferenciais em visualizações gráficas acessíveis.
